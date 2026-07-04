@@ -1,0 +1,6 @@
+{
+  "name": "BraidsByVuyo",
+  "description": "Premium natural hair braiding studio in Wendywood, Sandton, South Africa. Pain-free protective styling and organic hair care founded by Nomvuyo Morgan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
